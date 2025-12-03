@@ -4,27 +4,45 @@
     <title>Пример подключения плеера</title>
     <meta charset="utf-8">
     <link rel="stylesheet" href="font-awesome.min.css">
+    <style type="text/css">
+      .player-size {
+        width: 800px;
+        height: 600px;
+      }
+
+      .video-container {
+        width: 100%;
+        height: 100%
+      }
+
+      .background-button{
+        background-color:black;
+      }
+
+      .transparent-button {
+        border: none;
+        cursor: pointer;
+        background-color:
+        transparent;
+        width: 26px;
+        height: 21px
+      }
+
+      .icon-white {
+        color:white;
+      }
+
+    </style>
   </head>
   <body>
-    <div id="player" style="width: 800px; height: 600px;">
-      <div class="js-video-container" style="width: 100%; height: 100%"></div>
-      <div style="background-color:black;">
-        <button class="js-play-button"
-                style="border: none;
-                       cursor: pointer;
-                       background-color: transparent;
-                       width: 26px;
-                       height: 21px">
-          <i style="color:white;" class="fa fa-play" aria-hidden="true"></i>
+    <div id="player" class="player-size">
+      <div class="js-video-container video-container"></div>
+      <div class="background-button">
+        <button class="js-play-button transparent-button">
+          <i class="fa fa-play icon-white" aria-hidden="true"></i>
         </button>
-        <button class="js-pause-button"
-                hidden
-                style="border: none;
-                       cursor: pointer;
-                       background-color: transparent;
-                       width: 26px;
-                       height: 21px">
-          <i style="color:white;" class="fa fa-pause" aria-hidden="true"></i>
+        <button class="js-pause-button transparent-button" hidden>
+          <i class="fa fa-pause icon-white" aria-hidden="true"></i>
         </button>
       </div>
       <!-- Here can be placed player controls: play and volume buttons -->
