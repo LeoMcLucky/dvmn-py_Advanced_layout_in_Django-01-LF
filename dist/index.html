@@ -5,6 +5,10 @@
     <meta charset="utf-8">
     <link rel="stylesheet" href="font-awesome.min.css">
     <style type="text/css">
+      .shadow {
+        box-shadow: 0 0 15px 5px rgba(0,0,0,0.5);
+      }
+
       .player-size {
         width: 800px;
         height: 600px;
@@ -35,9 +39,9 @@
     </style>
   </head>
   <body>
-    <div id="player" class="player-size">
+    <div id="player" class="player-size shadow">
       <div class="js-video-container video-container"></div>
-      <div class="background-button">
+      <div class="background-button shadow">
         <button class="js-play-button transparent-button">
           <i class="fa fa-play icon-white" aria-hidden="true"></i>
         </button>
