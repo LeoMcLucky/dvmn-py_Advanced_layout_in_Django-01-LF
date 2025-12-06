@@ -22,6 +22,12 @@ python3 livereload docs
 
 После этого переходите по ссылке [http://127.0.0.1:35729/](http://127.0.0.1:35729/), вы увидите плеер.
 
+## Просмотр онлайн
+
+Для просотра работы плеера онлайн - Вы можете перейти по ссылке [https://leomclucky.github.io/dvmn-py_Advanced_layout_in_Django-01-LF/](https://leomclucky.github.io/dvmn-py_Advanced_layout_in_Django-01-LF/)
+
+![alt text](demo.png)
+
 ## Цели проекта
 
 Код написан в учебных целях — это урок в курсе по Python и веб-разработке на сайте [Devman](https://dvmn.org).
