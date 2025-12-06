@@ -17,7 +17,7 @@ pip install -r requirements.txt
 Для запуска сайта локально у вас уже должен быть установлен Python 3.
 Перейдите
 ```sh
-python3 livereload dist
+python3 livereload docs
 ```
 
 После этого переходите по ссылке [http://127.0.0.1:35729/](http://127.0.0.1:35729/), вы увидите плеер.
