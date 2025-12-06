@@ -1,6 +1,17 @@
 <!DOCTYPE html>
-<html>
+<html lang="ru">
   <head>
+    <link rel="icon"
+          type="image/png"
+          href="static/favicon/favicon-96x96.png"
+          sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="static/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="static/favicon/favicon.ico" />
+    <link rel="apple-touch-icon"
+          sizes="180x180"
+          href="static/favicon/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="MyWebSite" />
+    <link rel="manifest" href="static/favicon/site.webmanifest" />
     <title>Пример подключения плеера</title>
     <meta charset="utf-8">
     <script src="https://kit.fontawesome.com/31f741e749.js"
@@ -19,14 +30,15 @@
         flex-direction: column;
       }
 
-      .video-container {
+      .video-container-size {
         flex-grow: 1;
       }
 
       .background-button{
         background-color:black;
-        padding-left: 5px;
-        padding-right: 5px;
+        padding-left: 2px;
+        padding-right: 2px;
+        padding-bottom: 5px;
         display: flex;
         gap: 10px;
       }
@@ -58,7 +70,7 @@
   <body>
     <div>
       <div id="player" class="player-size shadow">
-        <div class="js-video-container video-container"></div>
+        <div class="js-video-container video-container-size"></div>
         <div class="background-button">
           <button class="js-play-button control-button">
             <i class="fa fa-play icon-white icon-large" aria-hidden="true"></i>
@@ -78,11 +90,10 @@
           </button>
         </div>
       </div>
-      <!-- Here can be placed player controls: play and volume buttons -->
     </div>
     <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
     <script src="https://unpkg.com/playable@2.10.3/dist/statics/playable.bundle.min.js"></script>
-    <script src="player.js"></script>
+    <script src="static/player.js"></script>
     <script type="text/javascript">createPlayer({elementId: 'player'});</script>
   </body>
 </html>
