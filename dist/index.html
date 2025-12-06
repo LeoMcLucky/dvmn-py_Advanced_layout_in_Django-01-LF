@@ -3,7 +3,8 @@
   <head>
     <title>Пример подключения плеера</title>
     <meta charset="utf-8">
-    <link rel="stylesheet" href="font-awesome.min.css">
+    <script src="https://kit.fontawesome.com/31f741e749.js"
+            crossorigin="anonymous"></script>
     <style type="text/css">
       section, header, nav, article, aside, footer { display: block; }
 
@@ -35,7 +36,7 @@
         cursor: pointer;
         background-color:
         transparent;
-        width: 26px;
+        width: 34.5px;
         height: 21px
       }
 
@@ -45,6 +46,11 @@
 
       .icon-large {
         font-size: large;
+      }
+
+      .indent{
+        display: flex;
+        flex-grow: 1;
       }
 
     </style>
@@ -65,6 +71,10 @@
           </button>
           <button class="js-mute-button control-button" hidden>
             <i class="fa fa-volume-up icon-white icon-large" aria-hidden="true"></i>
+          </button>
+          <div class="indent"></div>
+          <button class="js-fullscreen-button control-button">
+            <i class="fa-solid fa-expand icon-white icon-large" aria-hidden="true"></i>
           </button>
         </div>
       </div>
