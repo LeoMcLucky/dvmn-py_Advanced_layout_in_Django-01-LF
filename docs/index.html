@@ -10,6 +10,10 @@
     <link rel="apple-touch-icon"
           sizes="180x180"
           href="static/favicon/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital@0;1&display=swap"
+          rel="stylesheet">
     <meta name="apple-mobile-web-app-title" content="MyWebSite" />
     <link rel="manifest" href="static/favicon/site.webmanifest" />
     <title>Пример подключения плеера</title>
@@ -55,10 +59,21 @@
         color:white;
       }
 
-      .indent{
+      .viewing-panel{
         display: flex;
         flex-grow: 1;
+        flex-direction: row;
+        justify-content: space-between;
+        color: white;
       }
+
+      .roboto-time{
+      font-family: "Roboto", sans-serif;
+      font-optical-sizing: auto;
+      font-weight: 400;
+      font-style: normal;
+      font-variation-settings: "wdth" 100;
+    }
 
     </style>
   </head>
@@ -79,7 +94,15 @@
           <button class="js-mute-button control-button" hidden>
             <i class="fa fa-volume-up fa-lg" aria-hidden="true"></i>
           </button>
-          <div class="indent"></div>
+          <div class="viewing-panel roboto-time">
+            <div>
+              <span class="js-current-time"></span>
+            </div>
+            —
+            <div>
+              <span class="js-duration"></span>
+            </div>
+          </div>
           <button class="js-fullscreen-button control-button">
             <i class="fa-solid fa-expand fa-xl" aria-hidden="true"></i>
           </button>
