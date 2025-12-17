@@ -44,8 +44,6 @@
         gap: 2px;
         align-items: center;
         height: 42px;
-        /* height: 33px;
-        padding-top: 9px; */
       }
 
       .control-button {
@@ -88,7 +86,7 @@
       align-items: center;
       flex-grow: 1;
       border-radius: 2px;
-      display: flex; /* Ключевой момент */
+      display: flex;
     }
 
     .viewing-progress-slider{
@@ -99,15 +97,25 @@
     }
 
     .dot {
-    height: 8px;
-    width: 8px;
-    background-color: red;
-    border-radius: 50%;
-    display: inline-block;
-    border: solid;
-    border-color: white;
-    border-width: 3px;
-    margin-left: -7px;
+      height: 8px;
+      width: 8px;
+      background-color: red;
+      border-radius: 50%;
+      display: inline-block;
+      border: solid;
+      border-color: white;
+      border-width: 3px;
+      margin-left: -7px;
+
+      opacity: 0;
+      transition-property: opacity;
+      transition-duration: 300ms;
+      transition-timing-function: ease-in-out;
+
+    }
+
+    .background-button:hover .dot {
+      opacity: 1;
     }
 
 
@@ -136,9 +144,6 @@
             </div>
             <div class="viewing-progressbar">
               <div class="js-progress viewing-progress">
-                <!-- <div class="js-progress-slider viewing-progress-slider">
-                  <span class="dot"></span>
-                </div> -->
                 <div class="js-progress-slider viewing-progress-slider"></div>
                 <div class="dot"></div>
               </div>
