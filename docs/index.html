@@ -1,31 +1,32 @@
 <!DOCTYPE html>
 <html lang="ru">
   <head>
+    <meta charset="utf-8">
+    <meta name="description" content="Пример подключения видеоплеера.">
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.css"
           integrity="sha512-oHDEc8Xed4hiW6CxD7qjbnI+B07vDdX7hEPTvn9pSZO1bcRqHp8mj9pyr+8RVC2GmtEfI2Bi9Ke9Ass0as+zpg=="
           crossorigin="anonymous"
-          referrerpolicy="no-referrer" />
+          referrerpolicy="no-referrer">
     <link rel="icon"
           type="image/png"
           href="static/favicon/favicon-96x96.png"
-          sizes="96x96" />
-    <link rel="icon" type="image/svg+xml" href="static/favicon/favicon.svg" />
-    <link rel="shortcut icon" href="static/favicon/favicon.ico" />
+          sizes="96x96">
+    <link rel="icon" type="image/svg+xml" href="static/favicon/favicon.svg">
+    <link rel="shortcut icon" href="static/favicon/favicon.ico">
     <link rel="apple-touch-icon"
           sizes="180x180"
-          href="static/favicon/apple-touch-icon.png" />
+          href="static/favicon/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital@0;1&display=swap"
           rel="stylesheet">
-    <meta name="apple-mobile-web-app-title" content="MyWebSite" />
-    <link rel="manifest" href="static/favicon/site.webmanifest" />
+    <meta name="apple-mobile-web-app-title" content="MyWebSite">
+    <link rel="manifest" href="static/favicon/site.webmanifest">
     <title>Пример подключения плеера</title>
-    <meta charset="utf-8">
     <script src="https://kit.fontawesome.com/31f741e749.js"
             crossorigin="anonymous"></script>
-    <style type="text/css">
+    <style>
       section, header, nav, article, aside, footer { display: block; }
 
       .shadow {
@@ -71,7 +72,6 @@
 
       .roboto-time{
       font-family: "Roboto", sans-serif;
-      font-optical-sizing: auto;
       font-weight: 400;
       font-style: normal;
       font-variation-settings: "wdth" 100;
@@ -176,6 +176,6 @@
     <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
     <script src="https://unpkg.com/playable@2.10.3/dist/statics/playable.bundle.min.js"></script>
     <script src="static/player.js"></script>
-    <script type="text/javascript">createPlayer({elementId: 'player'});</script>
+    <script>createPlayer({elementId: 'player'});</script>
   </body>
 </html>
