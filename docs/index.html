@@ -1,6 +1,11 @@
 <!DOCTYPE html>
 <html lang="ru">
   <head>
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.css"
+          integrity="sha512-oHDEc8Xed4hiW6CxD7qjbnI+B07vDdX7hEPTvn9pSZO1bcRqHp8mj9pyr+8RVC2GmtEfI2Bi9Ke9Ass0as+zpg=="
+          crossorigin="anonymous"
+          referrerpolicy="no-referrer" />
     <link rel="icon"
           type="image/png"
           href="static/favicon/favicon-96x96.png"
@@ -91,7 +96,7 @@
     }
 
     .viewing-progress-slider{
-      background-color: red;
+      background-color: #f8104d;
       height: 5px;
       align-items: center;
       border-radius: 2px;
@@ -100,7 +105,7 @@
     .dot {
       height: 8px;
       width: 8px;
-      background-color: red;
+      background-color: #f8104d;
       border-radius: 50%;
       display: inline-block;
       border: solid;
@@ -117,6 +122,15 @@
 
     .viewing-progressbar:hover .dot {
       opacity: 1;
+    }
+
+    button:focus {
+      outline: none;
+    }
+
+    button:focus-visible {
+      outline: 2px solid white;
+      outline-offset: 2px;
     }
 
 
