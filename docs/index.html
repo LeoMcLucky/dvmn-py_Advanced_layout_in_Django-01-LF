@@ -23,144 +23,36 @@
           rel="stylesheet">
     <meta name="apple-mobile-web-app-title" content="MyWebSite">
     <link rel="manifest" href="static/favicon/site.webmanifest">
+    <link rel="stylesheet" href="./static/styles.css">
     <title>Пример подключения плеера</title>
     <script src="https://kit.fontawesome.com/31f741e749.js"
             crossorigin="anonymous"></script>
-    <style>
-      section, header, nav, article, aside, footer { display: block; }
-
-      .shadow {
-        box-shadow: 0 0 15px 5px rgba(0,0,0,0.5);
-      }
-
-      .player-size {
-        width: 800px;
-        height: 600px;
-        display: flex;
-        flex-direction: column;
-      }
-
-      .video-container-size {
-        flex-grow: 1;
-      }
-
-      .background-button{
-        background-color:black;
-        display: flex;
-        gap: 2px;
-        align-items: center;
-        height: 42px;
-      }
-
-      .control-button {
-        border: none;
-        cursor: pointer;
-        background-color:
-        transparent;
-        width: 35px;
-        height: 21px;
-
-        color:white;
-      }
-
-      .viewing-panel{
-        display: flex;
-        flex-grow: 1;
-        justify-content: space-between;
-        color: white;
-      }
-
-      .roboto-time{
-      font-family: "Roboto", sans-serif;
-      font-weight: 400;
-      font-style: normal;
-      font-variation-settings: "wdth" 100;
-    }
-
-    .viewing-progressbar{
-      flex-grow: 3;
-      display: flex;
-      align-items: center;
-      margin-left: 10px;
-      margin-right: 10px;
-      cursor: pointer;
-    }
-
-    .viewing-progress{
-      background-color: grey;
-      height: 5px;
-      align-items: center;
-      flex-grow: 1;
-      border-radius: 2px;
-      display: flex;
-    }
-
-    .viewing-progress-slider{
-      background-color: #f8104d;
-      height: 5px;
-      align-items: center;
-      border-radius: 2px;
-    }
-
-    .dot {
-      height: 8px;
-      width: 8px;
-      background-color: #f8104d;
-      border-radius: 50%;
-      display: inline-block;
-      border: solid;
-      border-color: white;
-      border-width: 3px;
-      margin-left: -7px;
-
-      opacity: 0;
-      transition-property: opacity;
-      transition-duration: 300ms;
-      transition-timing-function: ease-in-out;
-
-    }
-
-    .viewing-progressbar:hover .dot {
-      opacity: 1;
-    }
-
-    button:focus {
-      outline: none;
-    }
-
-    button:focus-visible {
-      outline: 2px solid white;
-      outline-offset: 2px;
-    }
-
-
-    </style>
   </head>
   <body>
     <div>
-      <div id="player" class="player-size shadow">
-        <div class="js-video-container video-container-size"></div>
-        <div class="background-button">
+      <div id="player" class="video-player">
+        <div class="js-video-container screen"></div>
+        <div class="bottom-controls">
           <button class="js-play-button control-button">
-            <i class="fa fa-play fa-xl" aria-hidden="true"></i>
+            <i class="fa fa-play fa-lg" aria-hidden="true"></i>
           </button>
           <button class="js-pause-button control-button" hidden>
-            <i class="fa fa-pause fa-xl" aria-hidden="true"></i>
+            <i class="fa fa-pause fa-lg" aria-hidden="true"></i>
           </button>
           <button class="js-volume-button control-button" hidden>
-            <i class="fa fa-volume-off fa-lg" aria-hidden="true"></i>
+            <i class="fa fa-volume-off fa-sm" aria-hidden="true"></i>
           </button>
           <button class="js-mute-button control-button" hidden>
-            <i class="fa fa-volume-up fa-lg" aria-hidden="true"></i>
+            <i class="fa fa-volume-up fa-sm" aria-hidden="true"></i>
           </button>
-          <div class="viewing-panel roboto-time">
+          <div class="viewing-panel font-roboto-time">
             <div>
               <span class="js-current-time"></span>
             </div>
-            <div class="viewing-progressbar">
-              <div class="js-progress viewing-progress">
-                <div class="js-progress-slider viewing-progress-slider"></div>
-                <div class="dot"></div>
+            <div class="viewing-progress">
+              <div class="js-progress viewing-progress-track">
+                <div class="js-progress-slider viewing-progress-fill"></div>
+                <div class="viewing-progress-dot"></div>
               </div>
             </div>
             <div>
@@ -168,7 +60,7 @@
             </div>
           </div>
           <button class="js-fullscreen-button control-button">
-            <i class="fa-solid fa-expand fa-xl" aria-hidden="true"></i>
+            <i class="fa-solid fa-expand fa-lg" aria-hidden="true"></i>
           </button>
         </div>
       </div>
